@@ -1,0 +1,28 @@
+# Compiled class files
+*.class
+target/
+out/
+bin/
+
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Sensitive local database credentials — never push real credentials
+src/main/resources/db.properties
+
+# Logs
+*.log
